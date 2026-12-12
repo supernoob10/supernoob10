@@ -4,6 +4,4 @@ I write code for fun, and somehow it never gets old.
 
 ### about me
 
-- I mainly use NixOS because I hate my life
-- I build things just because it's fun
-- I always like learning something new
+I mainly use NixOS because I hate my life, and I build things for fun and love learning something new along the way. Also, I'm a boring person. 🫩
