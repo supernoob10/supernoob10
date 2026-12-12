@@ -1,11 +1,10 @@
-# Hi, I'm supernoob10 👋
+## supernoob10 
 
-I code for fun, and I'm passionate about it.
+I write code for fun, and somehow it never gets old.
 
-## About me
+### about me
 
-- I use NixOS, Arch and Linux Mint
+- I use NixOS, Arch and Linux Mint 
 - I build things just because it's fun
 - Always learning something new
-
-*btw, I use Nix, Arch and Mint* 😎
+- 
